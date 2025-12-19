@@ -1,0 +1,3 @@
+our experiment' datasets:
+- Thí nghiệm 1: Fine-tuning SwinIR cho bài toán Siêu phân giải ảnh X-quang phổi: https://www.kaggle.com/datasets/nih-chest-xrays/data
+- Thí nghiệm 2: Thử nghiệm khôi phục ảnh vệ tinh trên model pretrain của swinIR: https://www.kaggle.com/datasets/cristobaltudela/4x-satellite-image-super-resolution
